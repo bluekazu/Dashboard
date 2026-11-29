@@ -12,7 +12,7 @@
 //  sub task 에 link: "https://..." 를 넣으면 이름이 새 탭 링크가 된다.
 // =====================================================================
 
-const UPDATED = "2026-11-01";
+const UPDATED = "2026-11-29";
 
 const DASHBOARD = [
   {
@@ -88,12 +88,12 @@ const DASHBOARD = [
       {
         name: "독서",
         subtasks: [
-          { name: "인간의 아들", status: "in-progress", detail: "20261023 독서 시작" },
+          { name: "달콤한 악마가 내 안으로 들어왔다", status: "in-progress" },
           { name: "가호", status: "to-review", detail: "도서 도착 시 시작" },
           { name: "세계의 끝과 하드보일드 원더랜드", status: "to-review" },
           { name: "국경의 남쪽, 태양의 서쪽", status: "to-review" },
           { name: "애프터 다크", status: "to-review" },
-          { name: "룩백", status: "to-review" },
+          { name: "룩 백", status: "done" },
         ],
       },
     ],
