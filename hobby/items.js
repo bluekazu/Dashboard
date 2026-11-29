@@ -19,7 +19,7 @@ const ITEMS = [
     start: "2026-11-29",
     end: "2026-11-29",
     source: "yes24 구매",
-    image: "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791168761841.jpg",
+    image: "images/2026-comic-look-back.jpg",
     review:
       "어린 시절 나는 가로줄이 그어진 공책에 만화 그리기를 좋아하는 아이였다. " +
       "후지노처럼 본격적인 4컷 만화 - 기승전개가 있다 - 는 아니었지만, 당시 유행했던 오락실 격투 게임들의 캐릭터들을 흉내내어 주인공이 길을 나서며 이런저런 인물들과 격투를 벌이는 만화를 그리길 즐겼다. " +
