@@ -49,9 +49,11 @@
       const newer = items[idx - 1], older = items[idx + 1];
       const quote = Array.isArray(it.quote) ? it.quote.join("\n") : (it.quote || "");
       const photos = Array.isArray(it.photos) ? it.photos : [];
-      // 날짜 항목명: 여행만 별도 표기
+      // 날짜 항목명: 여행/게임은 별도 표기
       const L = it.category === "여행"
         ? { start: "여행 시작", end: "여행 종료", ongoing: "여행중" }
+        : it.category === "게임"
+        ? { start: "플레이 시작", end: "플레이 완료", ongoing: "플레이중" }
         : { start: "감상 시작", end: "감상 완료", ongoing: "감상중" };
       document.title = `${it.title} · Hobby Review`;
 
