@@ -21,7 +21,7 @@ const ITEMS = [
     start: "2026-12-05",
     end: "2026-12-13",
     source: "psn",
-    image: "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/582160/library_600x900.jpg",
+    image: "images/2026-game-assassins-creed-origins.jpg",
     review:
       "수년 전에 어쌔신 크리드 오디세이를 재밌게 즐기고 이번 psn 할인 시즌에 어쌔신 크리드 오리진과 발할라를 구매했다. " +
       "오리진은 기원전 1세기 경의 이집트를 배경으로 메자이 바예크와 아야의 모험을 다루고 있으며 사랑하는 이의 죽음에 대한 복수와 자유의지를 꺾으려는 억압에의 대항을 그린 모험극이자 오픈월드 게임이다. " +
