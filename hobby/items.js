@@ -21,7 +21,7 @@ const ITEMS = [
     start: "2026-12-13",
     end: "2026-12-14",
     source: "사내 정보열람실 블루레이",
-    image: "https://image.tmdb.org/t/p/w500/uzBuUwFXgMO8afkWXnLeudmrSfe.jpg",
+    image: "images/2026-movie-solitary-gourmet-the-movie.webp",
     review:
       "수입 잡화상 이노가시라 고로 씨의 우당탕탕 맛있는 모험. " +
       "추억 속의 맛을 찾기 위해 프랑스와 일본 그리고 한국을 넘나들며 식재료와 사람을 엮어가는 모험 속에서 때로는 아름다운 자연의 풍광과 사람들의 거리 그리고 배가 고파질 때 마다 어김없이 차려지는 맛있는 한상들을 만나게 된다. " +
